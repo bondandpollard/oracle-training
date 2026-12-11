@@ -4,6 +4,16 @@ Free, practical training courses in Oracle SQL, PL/SQL and APEX, developed by Bo
 
 The aim is to provide a structured learning pathway from writing your first SQL query to developing database applications. The courses use a common training dataset and combine technical explanations, worked examples, practical exercises and solutions.
 
+## Licence
+
+See the repository licence for the applicable terms of use and redistribution.
+
+---
+
+Developed by Bond & Pollard Ltd, established in 2008.
+
+This is an independent educational project and is not an official Oracle training or certification programme.
+
 ## Training courses
 
 | Course | Content | Status |
@@ -202,13 +212,3 @@ The training courses remain under development. Course modules and examples will 
 ## Contributions
 
 Corrections, suggestions and reproducible reports of errors are welcome. When reporting an issue, please include the course module and exercise number (where applicable), Oracle Database version, SQL client, relevant code and error messages or unexpected results.
-
-## Licence
-
-See the repository licence for the applicable terms of use and redistribution.
-
----
-
-Developed by Bond & Pollard Ltd, established in 2008.
-
-This is an independent educational project and is not an official Oracle training or certification programme.
