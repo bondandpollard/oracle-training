@@ -6,7 +6,9 @@ The aim is to provide a structured learning pathway from writing your first SQL 
 
 ## Licence
 
-See the repository licence for the applicable terms of use and redistribution.
+Copyright (c) 2026 Bond & Pollard Ltd.
+
+Released under the MIT Licence. See [LICENSE](LICENSE) for details.
 
 ---
 
@@ -23,6 +25,14 @@ This is an independent educational project and is not an official Oracle trainin
 | Oracle APEX | Developing database applications using Oracle Application Express | Planned |
 
 The courses are developed incrementally, one module at a time. Each completed module will include teaching material, executable SQL or PL/SQL examples as appropriate, exercises and solutions. This repository is the authoritative source for the training material and installation scripts.
+
+### Oracle SQL for Beginners — Course modules
+
+| Module | Teaching material | Worked examples | Solutions |
+| --- | --- | --- | --- |
+| 1 — Getting Started | [Module 1](sql/01-getting-started/README.md) | [SQL examples](sql/01-getting-started/examples.sql) | [Solutions](sql/01-getting-started/solutions.md) |
+
+Further modules will be published incrementally as they are developed and tested.
 
 ## Training environment
 
